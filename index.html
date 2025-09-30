@@ -360,8 +360,12 @@
         }
 
         .category-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .category-card:active {
+            transform: translateY(-5px) scale(0.98);
         }
 
         .category-image {
@@ -372,6 +376,12 @@
             justify-content: center;
             font-size: 4rem;
             color: var(--luxury-black);
+            transition: all 0.3s ease;
+        }
+
+        .category-card:hover .category-image {
+            background: linear-gradient(45deg, var(--accent-gold), var(--primary-gold));
+            transform: scale(1.1);
         }
 
         .category-info {
@@ -398,8 +408,8 @@
 
         .product-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: 1.2rem;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 1rem;
             margin-top: 3rem;
         }
 
@@ -419,14 +429,14 @@
         }
 
         .product-image {
-            height: 200px;
+            height: 180px;
             background: #f9f9f9;
             display: flex;
             align-items: center;
             justify-content: center;
             position: relative;
             overflow: hidden;
-            padding: 1rem;
+            padding: 0.8rem;
         }
 
         .product-image img {
@@ -436,7 +446,7 @@
         }
 
         .placeholder-icon {
-            font-size: 3rem;
+            font-size: 2.5rem;
             color: #ddd;
         }
 
@@ -446,9 +456,9 @@
             left: 0.5rem;
             background: var(--primary-gold);
             color: var(--luxury-black);
-            padding: 0.25rem 0.6rem;
+            padding: 0.2rem 0.5rem;
             border-radius: 4px;
-            font-size: 0.7rem;
+            font-size: 0.65rem;
             font-weight: bold;
             text-transform: uppercase;
         }
@@ -459,23 +469,23 @@
             right: 0.5rem;
             background: #ff6b6b;
             color: white;
-            padding: 0.25rem 0.5rem;
+            padding: 0.2rem 0.5rem;
             border-radius: 4px;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             font-weight: bold;
         }
 
         .product-info {
-            padding: 1rem;
+            padding: 0.8rem;
         }
 
         .product-name {
-            font-size: 0.95rem;
-            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            margin-bottom: 0.4rem;
             color: var(--luxury-black);
             font-weight: 500;
             line-height: 1.3;
-            height: 2.6em;
+            height: 2.4em;
             overflow: hidden;
             display: -webkit-box;
             -webkit-line-clamp: 2;
@@ -483,26 +493,26 @@
         }
 
         .product-price-section {
-            margin-bottom: 0.8rem;
+            margin-bottom: 0.6rem;
         }
 
         .product-price {
-            font-size: 1.3rem;
+            font-size: 1.1rem;
             font-weight: bold;
             color: var(--luxury-black);
         }
 
         .original-price {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             color: #999;
             text-decoration: line-through;
-            margin-left: 0.5rem;
+            margin-left: 0.3rem;
         }
 
         .product-stock {
             color: #28a745;
-            font-size: 0.75rem;
-            margin-bottom: 0.8rem;
+            font-size: 0.7rem;
+            margin-bottom: 0.6rem;
         }
 
         .product-stock.low-stock {
@@ -514,12 +524,12 @@
             background: var(--luxury-black);
             color: var(--pure-white);
             border: none;
-            padding: 0.7rem;
+            padding: 0.6rem;
             border-radius: 6px;
             cursor: pointer;
             transition: all 0.3s ease;
             font-weight: 600;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
         }
 
         .add-to-cart:hover {
@@ -738,10 +748,10 @@
                 padding: 0 0.5rem;
             }
 
-            /* SMALLER PRODUCT CARDS ON MOBILE */
+            /* SMALLER PRODUCT CARDS ON MOBILE - 3 PER ROW */
             .product-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 0.5rem;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 0.4rem;
                 padding: 0;
             }
 
@@ -750,58 +760,58 @@
             }
 
             .product-image {
-                height: 110px;
-                padding: 0.5rem;
+                height: 90px;
+                padding: 0.4rem;
             }
 
             .placeholder-icon {
-                font-size: 2rem;
+                font-size: 1.5rem;
             }
 
             .product-badge {
-                top: 0.3rem;
-                left: 0.3rem;
-                padding: 0.2rem 0.4rem;
-                font-size: 0.6rem;
+                top: 0.2rem;
+                left: 0.2rem;
+                padding: 0.15rem 0.3rem;
+                font-size: 0.5rem;
             }
 
             .discount-badge {
-                top: 0.3rem;
-                right: 0.3rem;
-                padding: 0.2rem 0.4rem;
-                font-size: 0.65rem;
+                top: 0.2rem;
+                right: 0.2rem;
+                padding: 0.15rem 0.3rem;
+                font-size: 0.55rem;
             }
 
             .product-info {
-                padding: 0.6rem;
+                padding: 0.5rem;
             }
 
             .product-name {
-                font-size: 0.8rem;
-                margin-bottom: 0.4rem;
-                height: 2.4em;
+                font-size: 0.7rem;
+                margin-bottom: 0.3rem;
+                height: 2.2em;
             }
 
             .product-price-section {
-                margin-bottom: 0.5rem;
+                margin-bottom: 0.4rem;
             }
 
             .product-price {
-                font-size: 1rem;
+                font-size: 0.85rem;
             }
 
             .original-price {
-                font-size: 0.75rem;
+                font-size: 0.65rem;
             }
 
             .product-stock {
-                font-size: 0.7rem;
-                margin-bottom: 0.6rem;
+                font-size: 0.6rem;
+                margin-bottom: 0.5rem;
             }
 
             .add-to-cart {
-                padding: 0.55rem;
-                font-size: 0.8rem;
+                padding: 0.45rem;
+                font-size: 0.7rem;
             }
 
             .filter-btn {
@@ -919,6 +929,7 @@
 
             <div style="margin-top: 2rem;">
                 <h4 style="color: var(--primary-gold); margin-bottom: 1rem;">Product Management</h4>
+                <button class="admin-btn" onclick="clearAllProducts()" style="background: #ff6b6b; width: 100%; margin-bottom: 1rem;">Clear All Products</button>
                 <div id="adminProductList" style="max-height: 300px; overflow-y: auto;">
                 </div>
             </div>
@@ -1160,7 +1171,7 @@
                     <h3 style="color: var(--primary-gold); margin-bottom: 1rem;">Contact Info</h3>
                     <p><i class="fas fa-phone"></i> +234 915 466 7099</p>
                     <p><i class="fas fa-envelope"></i> Horlazbrandwearcollection@gmail.com</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Offa,kwara state,Nigeria</p>
+                    <p><i class="fas fa-map-marker-alt"></i>Offa,Kwara-state,Nigeria</p>
                 </div>
             </div>
 
@@ -1234,11 +1245,86 @@
             <h2 style="text-align: center; margin-bottom: 2rem;">Login to Your Account</h2>
             <form onsubmit="handleLogin(event)">
                 <div class="form-group">
-                    <label>Email/Phone:</label>
-                    <input type="text" id="loginEmail" required>
+                    <label>Email:</label>
+                    <input type="email" id="loginEmail" required>
                 </div>
                 <div class="form-group">
                     <label>Password:</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="form-btn">Login</button>
+                <p style="text-align: center; margin-top: 1rem;">
+                    Don't have an account? 
+                    <a href="#" onclick="switchModal('loginModal', 'signupModal')" style="color: var(--primary-gold); cursor: pointer;">Sign Up</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal('signupModal')">&times;</button>
+            <h2 style="text-align: center; margin-bottom: 2rem;">Create Your Account</h2>
+            <form onsubmit="handleSignup(event)">
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text" id="signupName" required>
+                </div>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" id="signupEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone:</label>
+                    <input type="tel" id="signupPhone" required>
+                </div>
+                <div class="form-group">
+                    <label>Password:</label>
+                    <input type="password" id="signupPassword" required minlength="6">
+                </div>
+                <button type="submit" class="form-btn">Create Account</button>
+                <p style="text-align: center; margin-top: 1rem;">
+                    Already have an account? 
+                    <a href="#" onclick="switchModal('signupModal', 'loginModal')" style="color: var(--primary-gold); cursor: pointer;">Login</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- OTP Verification Modal -->
+    <div class="modal" id="otpModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal('otpModal')">&times;</button>
+            <h2 style="text-align: center; margin-bottom: 1rem;">Verify Your Email</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 2rem;">
+                We've sent a 6-digit verification code to<br>
+                <strong id="verificationEmail"></strong>
+            </p>
+            
+            <div style="background: var(--light-gray); padding: 1.5rem; border-radius: 10px; margin-bottom: 2rem; text-align: center;">
+                <p style="color: #666; margin-bottom: 0.5rem;">Your verification code is:</p>
+                <h1 id="displayedCode" style="color: var(--primary-gold); font-size: 3rem; letter-spacing: 0.5rem; margin: 1rem 0;"></h1>
+                <p style="color: #999; font-size: 0.9rem;">(Demo mode - code shown on screen)</p>
+            </div>
+            
+            <form onsubmit="handleOTPVerification(event)">
+                <div class="form-group">
+                    <label>Enter Verification Code:</label>
+                    <input type="text" id="otpCode" maxlength="6" required 
+                           style="text-align: center; font-size: 1.5rem; letter-spacing: 0.5rem;"
+                           placeholder="000000">
+                </div>
+                <button type="submit" class="form-btn">Verify Account</button>
+                <p style="text-align: center; margin-top: 1rem;">
+                    Didn't receive code? 
+                    <a href="#" onclick="resendOTP()" style="color: var(--primary-gold); cursor: pointer;">Resend</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification -->>
                     <input type="password" id="loginPassword" required>
                 </div>
                 <button type="submit" class="form-btn">Login</button>
@@ -1264,17 +1350,8 @@
         let isOwnerLoggedIn = false;
         let products = [];
 
-        // Default Products
-        const DEFAULT_PRODUCTS = [
-            {id: 1, name: "Premium Cotton Shirt", price: 15000, category: "clothing", image: "", description: "High-quality cotton shirt with premium finish", stock: 25, featured: true, discount: 20},
-            {id: 2, name: "Classic Polo Shirt", price: 12000, category: "clothing", image: "", description: "Comfortable classic polo shirt", stock: 30, featured: false, discount: 0},
-            {id: 3, name: "Luxury Face Cap", price: 8000, category: "accessories", image: "", description: "Premium branded face cap", stock: 50, featured: true, discount: 15},
-            {id: 4, name: "Premium Slides", price: 18000, category: "footwear", image: "", description: "Comfortable premium slides", stock: 20, featured: true, discount: 25},
-            {id: 5, name: "Gold Watch", price: 85000, category: "watches", image: "", description: "Luxury gold-plated watch", stock: 5, featured: true, discount: 30},
-            {id: 6, name: "Designer T-Shirt", price: 10000, category: "clothing", image: "", description: "Trendy designer t-shirt", stock: 40, featured: false, discount: 0},
-            {id: 7, name: "Casual Trousers", price: 22000, category: "clothing", image: "", description: "Comfortable casual trousers", stock: 15, featured: false, discount: 10},
-            {id: 8, name: "Sport Slides", price: 15000, category: "footwear", image: "", description: "Athletic premium slides", stock: 25, featured: false, discount: 0},
-        ];
+        // Default Products - EMPTY (Admin can add their own)
+        const DEFAULT_PRODUCTS = [];
 
         // Load products from storage or use defaults
         function loadProductsFromStorage() {
@@ -1593,6 +1670,21 @@
             }
         }
 
+        function clearAllProducts() {
+            if (!isOwnerLoggedIn) {
+                showNotification('Access denied!', 'error');
+                return;
+            }
+            
+            if (confirm('Are you sure you want to delete ALL products? This cannot be undone!')) {
+                products = [];
+                saveProducts();
+                displayProducts(products);
+                updateAdminProductList();
+                showNotification('All products cleared!', 'success');
+            }
+        }
+
         // Modal functions
         function openModal(modalId) {
             document.getElementById(modalId).style.display = 'flex';
@@ -1604,9 +1696,78 @@
 
         function handleLogin(event) {
             event.preventDefault();
-            user = {name: 'Customer', email: document.getElementById('loginEmail').value};
+            const email = document.getElementById('loginEmail').value;
+            user = {name: 'Customer', email: email};
             closeModal('loginModal');
             showNotification('Logged in successfully!', 'success');
+        }
+
+        function switchModal(currentModal, newModal) {
+            closeModal(currentModal);
+            openModal(newModal);
+        }
+
+        function handleSignup(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('signupName').value;
+            const email = document.getElementById('signupEmail').value;
+            const phone = document.getElementById('signupPhone').value;
+            
+            // Generate random 6-digit code
+            const verificationCode = Math.floor(100000 + Math.random() * 900000).toString();
+            
+            // Store for verification
+            window.pendingVerification = {
+                name: name,
+                email: email,
+                phone: phone,
+                code: verificationCode
+            };
+            
+            // Show verification modal
+            document.getElementById('verificationEmail').textContent = email;
+            document.getElementById('displayedCode').textContent = verificationCode;
+            
+            closeModal('signupModal');
+            openModal('otpModal');
+            
+            showNotification('Verification code generated! Check the screen.', 'success');
+        }
+
+        function handleOTPVerification(event) {
+            event.preventDefault();
+            
+            const enteredCode = document.getElementById('otpCode').value;
+            const correctCode = window.pendingVerification ? window.pendingVerification.code : '';
+            
+            if (enteredCode === correctCode) {
+                user = {
+                    name: window.pendingVerification.name,
+                    email: window.pendingVerification.email,
+                    phone: window.pendingVerification.phone
+                };
+                
+                closeModal('otpModal');
+                showNotification(`Welcome ${user.name}! Account verified successfully!`, 'success');
+                
+                // Clear verification data
+                delete window.pendingVerification;
+                document.getElementById('otpCode').value = '';
+            } else {
+                showNotification('Invalid verification code! Please try again.', 'error');
+                document.getElementById('otpCode').value = '';
+            }
+        }
+
+        function resendOTP() {
+            if (window.pendingVerification) {
+                // Generate new code
+                const newCode = Math.floor(100000 + Math.random() * 900000).toString();
+                window.pendingVerification.code = newCode;
+                document.getElementById('displayedCode').textContent = newCode;
+                showNotification('New verification code generated!', 'success');
+            }
         }
 
         function handleContactForm(event) {
